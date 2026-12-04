@@ -107,7 +107,6 @@ Voir [LICENSE](./LICENSE).
 
 ## Crédits
 
-- Projet original / upstream : OpenTune
 - Fork et personnalisation : **KI-GEST / KI-Tube**
 
 ## Support / Issues
