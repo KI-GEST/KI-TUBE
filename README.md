@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="KI-Tube" width="160" />
+  <img width="900" height="900" alt="ki-tube" src="https://github.com/user-attachments/assets/b9296020-b293-4ffd-a040-0516c8821ca4" />
 </p>
 
 # KI-Tube
