@@ -1,3 +1,25 @@
-﻿# KI-Tube
+<p align="center">
+  <img src="assets/icon.png" alt="KI-Tube" width="160" />
+</p>
 
-APK Android KI-Tube. Téléchargez l'APK depuis les Releases.
+# KI-Tube
+
+**KI-Tube** est un lecteur de musique Android en français, fork d'OpenTune / YouTube Music, avec mises à jour GitHub intégrées.
+
+## Fonctionnalités
+
+- Interface en français par défaut
+- Lecture YouTube Music
+- Mise à jour automatique dans l'app (vérification à l'ouverture, téléchargement en arrière-plan, installation)
+- Écran allumé pendant la lecture
+- APK publié directement dans les Releases GitHub
+
+## Télécharger
+
+Téléchargez la dernière APK depuis la page [Releases](https://github.com/KI-GEST/KI-TUBE/releases/latest) :
+
+- `KI-Tube-vX.Y.Z-universal.apk`
+
+## Tags
+
+`android` `music-player` `youtube-music` `kotlin` `jetpack-compose` `apk` `open-source` `ki-tube`
