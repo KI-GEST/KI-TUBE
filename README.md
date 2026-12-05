@@ -1,8 +1,8 @@
 ﻿<p align="center">
-  <img width="420" alt="KI-Tube" src="https://github.com/user-attachments/assets/b9296020-b293-4ffd-a040-0516c8821ca4" />
+  <img width="420" alt="KIKO-TUBE" src="https://github.com/user-attachments/assets/b9296020-b293-4ffd-a040-0516c8821ca4" />
 </p>
 
-<h1 align="center">KI-Tube</h1>
+<h1 align="center">KIKO-TUBE</h1>
 
 <p align="center">
   Lecteur de musique Android moderne basé sur YouTube Music / OpenTune, personnalisé pour une expérience simple, rapide et en français.
@@ -19,9 +19,9 @@
 
 ## Présentation
 
-**KI-Tube** est un fork Android d’OpenTune orienté expérience utilisateur :
+**KIKO-TUBE** est un fork Android d’OpenTune orienté expérience utilisateur :
 - interface en **français** par défaut,
-- branding **KI-Tube**,
+- branding **KIKO-TUBE**,
 - mises à jour intégrées depuis GitHub,
 - installation simple via APK.
 
@@ -52,7 +52,7 @@ Téléchargez la dernière version depuis :
 - **Releases GitHub :** https://github.com/KI-GEST/KI-TUBE/releases/latest
 
 Fichier recommandé :
-- `KI-Tube-vX.Y.Z-universal.apk`
+- `KIKO-TUBE-vX.Y.Z-universal.apk`
 
 > Remarque : les versions `v1.3.5+` utilisent une clé de signature release dédiée. Si vous venez d’une ancienne version signée différemment, Android peut demander de désinstaller l’ancienne version avant d’installer la nouvelle.
 
@@ -61,11 +61,11 @@ Fichier recommandé :
 1. Télécharger l’APK depuis la page Releases.
 2. Autoriser l’installation d’applications depuis la source (si demandé).
 3. Installer l’APK.
-4. Ouvrir KI-Tube.
+4. Ouvrir KIKO-TUBE.
 
 ## Mises à jour
 
-KI-Tube vérifie les nouvelles versions publiées sur GitHub Releases :
+KIKO-TUBE vérifie les nouvelles versions publiées sur GitHub Releases :
 - automatiquement à l’ouverture,
 - ou manuellement depuis **Paramètres > Avancé > Vérifier les mises à jour**.
 
@@ -76,7 +76,7 @@ Lorsqu’une mise à jour est disponible, l’application propose le télécharg
 Consultez la politique de confidentialité : [PRIVACY.md](./PRIVACY.md)
 
 Résumé :
-- pas de serveur de compte KI-Tube,
+- pas de serveur de compte KIKO-TUBE,
 - données principalement stockées localement sur l’appareil,
 - services tiers utilisés selon les fonctionnalités (YouTube/YouTube Music, GitHub, etc.).
 
@@ -107,9 +107,11 @@ Voir [LICENSE](./LICENSE).
 
 ## Crédits
 
-- Fork et personnalisation : **KI-GEST / KI-Tube**
+- Fork et personnalisation : **KI-GEST / KIKO-TUBE**
 
 ## Support / Issues
 
 - Issues : https://github.com/KI-GEST/KI-TUBE/issues
 - Dépôt : https://github.com/KI-GEST/KI-TUBE
+
+
